@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-100 via-indigo-100 to-purple-100 min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md p-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold text-blue-700">Food Delivery System</h1>
+        <div class="space-x-8 text-lg font-bold">
+            <a href="/" class="hover:text-blue-600">Home</a>
+            <a href="/predict" class="hover:text-blue-600">Predict</a>
+            <a href="/dashboard" class="text-blue-700">Dashboard</a>
+            <a href="/performance" class="hover:text-blue-600">Performance</a>
+        </div>
+    </nav>
+
+    <div class="text-center mt-12">
+        <h2 class="text-3xl font-bold text-gray-800">Delivery Analytics Dashboard</h2>
+        <p class="text-gray-700 mt-2">Insights from delivery dataset</p>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="flex justify-center mt-10 px-4">
+        <div class="grid md:grid-cols-2 gap-8 w-full max-w-5xl">
+
+            <!-- Avg Time Card -->
+            <div class="bg-amber-100/70 backdrop-blur-lg shadow-xl rounded-3xl p-8 
+            border border-amber-200 text-center">
+                <h3 class="text-lg font-semibold text-gray-700">Average Delivery Time</h3>
+                <p class="text-3xl font-bold text-blue-900 mt-4">
+                    {{ avg_time }} mins
+                </p>
+            </div>
+
+            <!-- On-Time Rate Card -->
+            <div class="bg-emerald-100/70 backdrop-blur-lg shadow-xl rounded-3xl p-8 
+            border border-emerald-200 text-center">
+                <h3 class="text-lg font-semibold text-gray-700">On-Time Delivery Rate</h3>
+                <p class="text-3xl font-bold text-green-800 mt-4">
+                    {{ on_time_rate }}%
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Chart Section -->
+    <div class="flex justify-center mt-12 pb-20 px-4">
+        <div class="bg-gradient-to-br from-purple-300/60 via-indigo-300/60 to-blue-300/60 
+                    backdrop-blur-lg shadow-2xl rounded-3xl p-8 border border-white/30 w-full max-w-4xl">
+            <h3 class="text-xl font-bold text-gray-800 mb-6 text-center">
+                Delivery Time Distribution
+            </h3>
+            <img src="/static/time_dist.png" class="rounded-xl mx-auto">
+        </div>
+    </div>
+
+</body>
+</html>

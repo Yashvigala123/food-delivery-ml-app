@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Delivery Analytics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-100 via-indigo-100 to-purple-100 min-h-screen">
+
+    <!-- Navbar (Same Style as Other Pages) -->
+    <nav class="bg-white shadow-md p-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold text-blue-700">Food Delivery System</h1>
+        <div class="space-x-8 text-lg font-bold">
+            <a href="/" class="text-blue-700">Home</a>
+            <a href="/predict" class="hover:text-blue-600">Predict</a>
+            <a href="/dashboard" class="hover:text-blue-600">Dashboard</a>
+            <a href="/performance" class="hover:text-blue-600">Performance</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="text-center mt-16 px-6">
+        <h2 class="text-4xl font-bold text-gray-800">
+            Food Delivery Analytics Platform
+        </h2>
+        <p class="mt-4 text-gray-700 text-lg">
+            Predict delivery time, explore insights, and evaluate model performance.
+        </p>
+    </div>
+
+    <!-- Clickable Cards -->
+    <div class="flex justify-center mt-16 px-6 pb-20">
+        <div class="grid md:grid-cols-3 gap-10 w-full max-w-6xl">
+
+            <!-- Predict -->
+            <a href="/predict"
+               class="bg-emerald-100/70 backdrop-blur-lg shadow-xl rounded-3xl p-10 
+          border border-emerald-200
+          hover:shadow-2xl hover:-translate-y-2
+          transition duration-300">
+
+                <h3 class="text-2xl font-bold text-gray-800">
+                    🚚 Prediction
+                </h3>
+                <p class="mt-4 text-gray-700">
+                    Enter delivery details and estimate delivery time instantly.
+                </p>
+            </a>
+
+            <!-- Dashboard -->
+            <a href="/dashboard"
+               class="bg-amber-100/70 backdrop-blur-lg shadow-xl rounded-3xl p-10 
+          border border-amber-200
+          hover:shadow-2xl hover:-translate-y-2
+          transition duration-300">
+
+                <h3 class="text-2xl font-bold text-gray-800">
+                    📊 Dashboard
+                </h3>
+                <p class="mt-4 text-gray-700">
+                    Explore delivery trends, averages and dataset insights.
+                </p>
+            </a>
+
+            <!-- Performance -->
+            <a href="/performance"
+               class="bg-rose-100/70 backdrop-blur-lg shadow-xl rounded-3xl p-10 
+          border border-rose-200
+          hover:shadow-2xl hover:-translate-y-2
+          transition duration-300">
+
+                <h3 class="text-2xl font-bold text-gray-800">
+                    📈 Performance
+                </h3>
+                <p class="mt-4 text-gray-700">
+                    View regression and classification model evaluation metrics.
+                </p>
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
